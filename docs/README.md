@@ -14,6 +14,13 @@
 - [运行与测试说明](运行与测试说明.md)：H2/PostgreSQL 启动、健康检查、清理 Worker 和 E2E 验证。
 - [PostgreSQL 联调环境](../infra/README.md)：本地 PostgreSQL 容器和 Flyway 迁移入口。
 
+## 测试阶段
+
+- [AI-03 测试计划](AI-03-测试计划.md)：范围、策略、核心用例、准入准出和风险。
+- [AI-03 测试报告](AI-03-测试报告.md)：本轮执行结果、缺陷、环境限制和准出结论。
+- [业务 E2E](../scripts/e2e_smoke.py)：完整授权与检索清理链路。
+- [权限负向测试](../scripts/authorization_smoke.py)：401、403、404、422 和跨用户隔离。
+
 ## 原型
 
 - [交互原型](../frontend/prototype/index.html)
